@@ -11,12 +11,13 @@ trick, a dish that tastes like it came from an expensive restaurant.
 
 ## The line
 
-> Crisp-skinned salmon seared in browned butter, finished with a squeeze of
-> lemon — buttery, bright, tastes like a $40 bistro plate.
+> Golden potatoes roasted with whole garlic until crackling, dusted with
+> smoked paprika — crisp outside, buttery inside, tastes far fancier than
+> it is.
 
-Three ingredients: salmon, butter, lemon. The trick is browning the butter
-first and searing the salmon skin-side down until crisp — the nutty butter and
-the bright lemon finish do the work a restaurant sauce would.
+Three ingredients: potatoes, garlic, smoked paprika. The trick is roasting
+the potatoes with whole garlic cloves until the edges crackle — the sweet
+roasted garlic and the smoky paprika do the work a restaurant sauce would.
 
 ## How it runs
 
