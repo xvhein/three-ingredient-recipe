@@ -11,13 +11,14 @@ trick, a dish that tastes like it came from an expensive restaurant.
 
 ## The line
 
-> Golden potatoes roasted with whole garlic until crackling, dusted with
-> smoked paprika — crisp outside, buttery inside, tastes far fancier than
-> it is.
+> Golden potatoes slow-roasted with whole garlic until crackling, dusted
+> with smoked paprika — crisp outside, fluffy inside, tastes far fancier
+> than it is.
 
-Three ingredients: potatoes, garlic, smoked paprika. The trick is roasting
-the potatoes with whole garlic cloves until the edges crackle — the sweet
-roasted garlic and the smoky paprika do the work a restaurant sauce would.
+Three ingredients: potatoes, garlic, smoked paprika. The trick is
+slow-roasting the potatoes with whole garlic cloves until the edges
+crackle — the sweet roasted garlic and the smoky paprika do the work a
+restaurant sauce would.
 
 ## How it runs
 

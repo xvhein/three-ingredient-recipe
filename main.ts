@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Golden potatoes roasted with whole garlic until crackling, dusted with smoked paprika — crisp outside, buttery inside, tastes far fancier than it is.";
+  "Golden potatoes slow-roasted with whole garlic until crackling, dusted with smoked paprika — crisp outside, fluffy inside, tastes far fancier than it is.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 if ([...LINE].length < 1 || [...LINE].length > 160) {
